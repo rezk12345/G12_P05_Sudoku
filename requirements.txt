@@ -1,0 +1,5 @@
+# Python 3.10 or newer. Tested with Python 3.13 and the versions in brackets.
+streamlit>=1.50      # GUI                     (tested 1.68.0)
+pandas>=2.1          # result tables           (tested 3.0.5)
+matplotlib>=3.8      # charts for the report   (tested 3.11.2)
+numpy>=1.26          # chart calculations      (tested 2.5.5)
