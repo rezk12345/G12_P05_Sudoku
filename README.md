@@ -9,10 +9,31 @@ algorithms side by side and export the results.
 
 ## Install
 
-You need Python 3.10 or newer. First open a terminal **in the project folder**: the folder that contains `src`
-and `requirements.txt`. It is called `G12_P05_Implementation` if you unzipped the submission, or
-`G12_P05_Sudoku-main` if you downloaded it from GitHub. Windows often unzips into a folder inside a folder:
-run `dir`, and if you only see another folder with the same name, `cd` into it.
+You need Python 3.10 or newer.
+
+**Step 1: open a terminal in the project folder.** The project folder is the one that directly contains `src`,
+`data` and `requirements.txt`. It is called `G12_P05_Implementation` if you unzipped the submission, or
+`G12_P05_Sudoku-main` if you downloaded it from GitHub. Windows often unzips into a folder inside a folder with the
+same name, so check first:
+
+```
+dir
+```
+
+If the list shows `src` and `requirements.txt`, you are in the right place. If it shows only another folder with the
+same name, go into it with `cd` and that name, then check again. For the submitted ZIP:
+
+```
+cd G12_P05_Implementation
+dir
+```
+
+(For the GitHub download, use `cd G12_P05_Sudoku-main` instead.)
+
+In VS Code, use File > Open Folder and select the folder that directly contains `src`; its terminal then starts in
+the right place.
+
+**Step 2: create the environment and install the libraries.**
 
 **Windows, PowerShell** (the default terminal in VS Code)
 
