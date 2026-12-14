@@ -9,25 +9,44 @@ algorithms side by side and export the results.
 
 ## Install
 
-You need Python 3.10 or newer.
+You need Python 3.10 or newer. First open a terminal **in the project folder**: the folder that contains `src`
+and `requirements.txt`. It is called `G12_P05_Implementation` if you unzipped the submission, or
+`G12_P05_Sudoku-main` if you downloaded it from GitHub. Windows often unzips into a folder inside a folder:
+run `dir`, and if you only see another folder with the same name, `cd` into it.
 
-**Windows (PowerShell or Command Prompt)**
+**Windows, PowerShell** (the default terminal in VS Code)
 
 ```
-cd G12_P05_Implementation
 python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+If PowerShell says that running scripts is disabled, run this once in the same window, then the `Activate.ps1`
+line again:
+
+```
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+```
+
+**Windows, Command Prompt**
+
+```
+python -m venv .venv
+.venv\Scripts\activate.bat
+python -m pip install -r requirements.txt
 ```
 
 **macOS / Linux**
 
 ```
-cd G12_P05_Implementation
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
+
+`(.venv)` at the start of the prompt shows that the environment is active. You only need to install once; next
+time, open the project folder, activate the environment again and run the program.
 
 ## Run
 
@@ -38,8 +57,9 @@ python src/main.py
 The GUI opens in your browser at http://localhost:8501. Stop it with Ctrl + C in the terminal.
 UserManual.pdf explains every feature.
 
-If Windows says the folder has no `src` or `requirements.txt`, the ZIP was extracted into a folder inside a
-folder: `cd` one level deeper, into the folder that contains `src`.
+If you see `No module named streamlit`, the environment is not active or the install step was skipped: activate it
+and run the install line again. If you see `can't open file ... src/main.py` or `Could not open requirements file`,
+the terminal is not in the project folder (see Install).
 
 ## Folders
 
@@ -62,7 +82,7 @@ data/public/                        public puzzle sets (Project Euler 96, Norvig
 
 ## Reproducing the report's results
 
-Run these from the `G12_P05_Implementation` folder. Results go to a new `results/` folder.
+Run these from the project folder, with the environment active. Results go to a new `results/` folder.
 
 ```
 python src/experiments/build_instances.py     # rebuilds data/instances.json (same puzzles, fixed seeds)
